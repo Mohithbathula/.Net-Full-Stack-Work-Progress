@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Student Profile</title>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #ffebee;
+        padding: 30px;
+        color: #333333;
+    }
+
+    .profile-container {
+        width: 80%;
+        max-width: 800px;
+        margin: auto;
+        background-color: white;
+        padding: 25px;
+        border-radius: 12px;
+        border-top: 6px solid #b71c1c;
+        box-shadow: 0 5px 20px rgba(183, 28, 28, 0.15);
+    }
+
+    h1 {
+        text-align: center;
+        color: #b71c1c;
+        font-size: 32px;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        margin-bottom: 10px;
+    }
+
+    .role {
+        text-align: center;
+        color: #d32f2f;
+        font-size: 18px;
+        font-style: italic;
+        margin-bottom: 20px;
+    }
+
+    h2 {
+        color: #c62828;
+        font-size: 22px;
+        margin-top: 20px;
+        margin-bottom: 10px;
+        text-decoration: underline;
+    }
+
+    .about {
+        background-color: #ffebee;
+        padding: 15px;
+        border-left: 5px solid #e53935;
+        line-height: 1.7;
+        word-spacing: 2px;
+        border-radius: 5px;
+    }
+
+    .skills {
+        background-color: #ffcdd2;
+        color: #8e0000;
+        padding: 15px;
+        font-size: 15px;
+        line-height: 2;
+        border-radius: 5px;
+    }
+
+    .courses {
+        background-color: #fce4ec;
+        padding: 15px;
+        border-radius: 8px;
+        border-left: 5px solid #c62828;
+    }
+
+    .courses li {
+        margin-left: 20px;
+        padding: 4px;
+    }
+
+    .contact {
+        background-color: #ef9a9a;
+        padding: 15px;
+        border-radius: 8px;
+        color: #7f0000;
+    }
+
+    .contact p {
+        margin: 8px 0;
+        font-size: 16px;
+    }
+
+    .footer {
+        text-align: center;
+        color: #b71c1c;
+        font-size: 14px;
+        margin-top: 20px;
+    }
+</style>
+
+</head>
+
+<body>
+
+    <div class="profile-container">
+
+        <h1>B. Mohith Kumar</h1>
+
+        <p class="role">Information Technology Student</p>
+
+        <h2>About Me</h2>
+
+        <p class="about">
+            I am an Information Technology student interested in
+            web development and software technologies. I like
+            learning new things and creating small projects to
+            improve my programming skills.
+        </p>
+
+        <h2>Technical Skills</h2>
+
+        <div class="skills">
+            <p>HTML - Web Page Structure</p>
+            <p>CSS - Web Page Styling</p>
+            <p>Python - Programming Language</p>
+            <p>C - Programming Fundamentals</p>
+        </div>
+
+        <h2>Courses</h2>
+
+        <div class="courses">
+            <ul>
+                <li>HTML Fundamentals</li>
+                <li>CSS Fundamentals</li>
+                <li>Python Programming</li>
+                <li>Data Structures and Algorithms</li>
+                <li>Web Development</li>
+            </ul>
+        </div>
+
+        <h2>Contact Information</h2>
+
+        <div class="contact">
+            <p>Email: mohithkumar9977@gmail.com</p>
+            <p>Phone: +91 9398423339</p>
+            <p>Location: Andhra Pradesh, India</p>
+        </div>
+
+        <p class="footer">
+            My Student Profile Using HTML and CSS
+        </p>
+
+    </div>
+
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</body>
+</html>
