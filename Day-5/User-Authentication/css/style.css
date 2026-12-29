@@ -1,0 +1,155 @@
+
+/* General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #232526, #414345);
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* Registration and Login Container */
+
+.container {
+    background-color: #ffffff;
+
+    width: 380px;
+    max-width: 90%;
+
+    padding: 35px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+
+    text-align: center;
+}
+
+.container h1 {
+    color: #b8860b;
+    margin-bottom: 10px;
+}
+
+.container p {
+    margin: 15px 0;
+    color: #555;
+}
+
+
+/* Input Fields */
+
+input {
+    width: 100%;
+
+    padding: 13px;
+    margin: 10px 0;
+
+    border: 1px solid #d4af37;
+    border-radius: 6px;
+
+    font-size: 15px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #b8860b;
+
+    box-shadow: 0 0 5px #e6c86e;
+}
+
+
+/* Buttons */
+
+button {
+    width: 100%;
+
+    padding: 13px;
+    margin-top: 15px;
+
+    background-color: #b8860b;
+    color: white;
+
+    border: none;
+    border-radius: 6px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #8b6508;
+}
+
+
+/* Links */
+
+a {
+    color: #a07808;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+/* Home Page */
+
+.home-container {
+    width: 450px;
+    padding: 40px;
+}
+
+.home-container h1 {
+    color: #b8860b;
+    margin-bottom: 25px;
+}
+
+.home-container h2 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.home-container p {
+    line-height: 2;
+    font-size: 17px;
+}
+
+
+/* Responsive Design */
+
+@media screen and (max-width: 480px) {
+
+    .container {
+        width: 95%;
+        padding: 25px 20px;
+    }
+
+    .container h1 {
+        font-size: 24px;
+    }
+
+    input {
+        font-size: 14px;
+    }
+
+    button {
+        font-size: 15px;
+    }
+
+}
